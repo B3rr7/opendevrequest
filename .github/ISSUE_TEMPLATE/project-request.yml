@@ -1,0 +1,31 @@
+name: Project request
+description: Ask for an app, website or bot
+title: "[Request] "
+labels: ["project"]
+body:
+  - type: textarea
+    id: work
+    attributes:
+      label: What do you need?
+    validations:
+      required: true
+  - type: input
+    id: budget
+    attributes:
+      label: Budget
+      placeholder: "INR 3000"
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Rules
+      options:
+        - label: I understand the platform does not hold or guarantee payments, and this post is public.
+          required: true
